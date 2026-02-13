@@ -1,11 +1,25 @@
-<!-- All items and subitems must be unique! Else things break -->
-- item A
-    - subitem A.1
-    - subitem A.2
-    - subitem A.3
-- item B
-- item C
-- item D
-    - subitem D.1
-    - subitem D.2
-    - subitem D.3
+<!-- All items and subitems must be unique! Each item/subitem must be on its own line with no breaks. -->
+- Position Description (PD)
+    - Update Position Details at the top of the <a href="https://arizona.app.box.com/file/1072969879791">template</a>
+    - Update Workload Distribution table. Summarize key accomplishments during the review period (no more than 50 words for each category)
+    - Signed by immediate adminstrative head (e.g., department head)
+- CV
+    - Sections/subsections match the listed titles and order given in the <a href="https://arizona.app.box.com/file/2056658659030">CV Guidance</a>
+    - All completed scholarship lists the percent contribution/effort
+    - All teaching lists the number of hours (credit hours or just hours for one-offs)
+- <a href="https://facultyportfolio.arizona.edu">Faculty Portfolio</a> <span style="color:red">SUBMIT BY JANUARY 9, 2026</span>
+    - Key Priorities
+      - Update 2025 priorities
+      - Refer to the <a href="https://arizona.app.box.com/file/2056651643580">Annual Review Best Practices</a>    
+    - Workload Distribution
+      - Enter the % time you allocate to scholarship (use the "research" box), service, and other professional activities. Ensure they add to 100%.
+      - 🚩 Upload signed PD as an attachment in this section. Set the appropriate start and end semester in the form
+    - Scholarly activity
+      - Matches items listed in CV
+      - Percent contribution/effort and the type of review is included (peer-review, editorially reviewed, etc)
+      - Completed activities are changed to 'completed' (no 'ongoing' entries)
+    - Close all key priorities, workload distributions, and activities from prior years (no 'ongoing' entries). Start a new priority/activity if a priority/activity will continue this year.
+    - CV Upload
+        - Ensure scholarship, grants, teaching matches what is entered in Faculty Portfolio
+        - 🚩 Upload CV as an attachment in this section. Set the appropriate start and end semester in the form
+    - Evaluation section: Verify your self-reflection has been saved prior to submitting. Do not attach your CV in this section.
